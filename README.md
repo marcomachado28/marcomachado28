@@ -32,7 +32,7 @@ Descrição: [Java, Algoritmos e Estruturas de Dados, Inteligência Artificial e
 **[Defensoria Pública da União]** – *[Estagiário]*  
 📅 [Jan/2023 – Dez/2024]  
 
-**[Auxiliar administrativo]** – *[Jovem Aprendiz]*  
+**[Humana Segurança - Auxiliar Administrativo]** – *[Jovem Aprendiz]*  
 📅 [Set/2026 – Atualmente]  
 
 ---
